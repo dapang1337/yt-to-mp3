@@ -1,0 +1,13 @@
+# Downloads
+downloads/
+
+# Audio
+*.mp3
+*.wav
+*.m4a
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
